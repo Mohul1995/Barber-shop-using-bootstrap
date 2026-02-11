@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barber Shop</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    font-family:'Poppins', sans-serif;
+}
+
+/* ================= HERO ================= */
+#banner{
+    background: linear-gradient(rgba(0,0,0,0.5),#009688),
+    url("Assets/images/banner.jpg");
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    color:#fff;
+}
+
+.banner-text{
+    padding-top:180px;
+}
+
+.banner-text h1{
+    font-family:'Kaushan Script', cursive;
+    font-size:120px;
+}
+
+/* CTA BUTTON EFFECT */
+.banner-btn a{
+    width:150px;
+    display:inline-block;
+    padding:12px 0;
+    margin:0 10px;
+    color:#fff;
+    border:1px solid #fff;
+    text-decoration:none;
+    position:relative;
+    z-index:1;
+    overflow:hidden;
+    text-align:center;
+    transition:color 0.5s;
+}
+
+.banner-btn a span{
+    position:absolute;
+    left:0;
+    top:0;
+    width:0%;
+    height:100%;
+    background:#fff;
+    z-index:-1;
+    transition:0.5s;
+}
+
+.banner-btn a:hover span{
+    width:100%;
+}
+
+.banner-btn a:hover{
+    color:#000;
+}
+
+/* ================= FEATURES ================= */
+#Features{
+    padding:100px 0;
+}
+
+#Features h3{
+    font-size:32px;      /* Bigger like original */
+    font-weight:600;
+    color:#009688;
+}
+
+#Features p{
+    font-size:18px;
+}
+
+.feature-icon{
+    width:55px;
+    height:55px;
+    border:1px solid #009688;
+    color:#009688;
+    font-size:28px;
+    line-height:55px;
+    text-align:center;
+    border-radius:8px;
+}
+
+.features-img img{
+    width:85%;
+    border-radius:10px;
+}
+
+/* ================= SERVICES ================= */
+#Service{
+    padding:100px 0;
+    background:#f4f4f4;
+}
+
+.single-service{
+    position:relative;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.single-service img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    background:linear-gradient(rgba(0,0,0,0.5),#009688);
+    opacity:0;
+    transition:0.5s;
+}
+
+.service-desc{
+    width:80%;
+    position:absolute;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+    color:#fff;
+    opacity:0;
+    transition:0.5s;
+}
+
+.single-service:hover .overlay{
+    opacity:1;
+}
+
+.single-service:hover .service-desc{
+    bottom:40%;
+    opacity:1;
+}
+
+/* ================= TESTIMONIAL ================= */
+#Testimonial{
+    padding:100px 0;
+}
+
+.testimonial-card{
+    padding:40px;
+    border-radius:6px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    transition:0.3s;
+    min-height:320px;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-7px);
+}
+
+.user img{
+    width:60px;
+    border-radius:5px;
+}
+
+/* ================= FOOTER ================= */
+#footer{
+    padding:100px 0 20px;
+    background:#efefef;
+    position:relative;
+    overflow:hidden;
+}
+
+.footer-img{
+    max-width:370px;
+    opacity:0.1;
+    position:absolute;
+    left:50%;
+    top:35%;
+    transform:translate(-50%,-50%);
+}
+
+.social-links i{
+    width:40px;
+    height:40px;
+    line-height:40px;
+    border:1px solid #009688;
+    margin:0 5px;
+    text-align:center;
+    color:#009688;
+    transition:0.3s;
+}
+
+.social-links i:hover{
+    background:#009688;
+    color:#fff;
+    transform:translateY(-5px);
+}
+
+@media(max-width:768px){
+    .banner-text h1{
+        font-size:50px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section id="banner" class="text-center">
+<div class="container banner-text">
+<h1>Hair Studio</h1>
+<p class="lead">Style Your Hair Is Style Your Life</p>
+<div class="banner-btn mt-4">
+<a href="#"><span></span>Find Out</a>
+<a href="#"><span></span>Read More</a>
+</div>
+</div>
+</section>
+
+<!-- FEATURES -->
+<section id="Features">
+<div class="container">
+<div class="text-center mb-5">
+<p class="text-success fw-bold">FEATURES</p>
+<h1>Why Choose Us</h1>
+</div>
+
+<div class="row align-items-center">
+<div class="col-lg-6">
+
+<h3>Experienced Staff</h3>
+<div class="d-flex align-items-center mb-4">
+<div class="feature-icon me-3"><i class="fa fa-shield"></i></div>
+<p>Professional and trained experts delivering premium service.</p>
+</div>
+
+<h3>Pre Booking Online</h3>
+<div class="d-flex align-items-center mb-4">
+<div class="feature-icon me-3"><i class="fa fa-check-square-o"></i></div>
+<p>Book appointments easily and avoid waiting time.</p>
+</div>
+
+<h3>Affordable Cost</h3>
+<div class="d-flex align-items-center">
+<div class="feature-icon me-3"><i class="fa fa-inr"></i></div>
+<p>Luxury grooming services at reasonable pricing.</p>
+</div>
+
+</div>
+
+<div class="col-lg-6 text-center features-img">
+<img src="Assets/images/barber-man.jpg" class="img-fluid">
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="Service">
+<div class="container">
+<div class="text-center mb-5">
+<p class="text-success fw-bold">SERVICES</p>
+<h1>We Provide Better</h1>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+<div class="single-service">
+<img src="Assets/images/pic-1.jpg">
+<div class="overlay"></div>
+<div class="service-desc">
+<h4>Hair Styling</h4>
+<hr>
+<p>Modern and classic styles tailored for you.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="single-service">
+<img src="Assets/images/pic-2.jpg">
+<div class="overlay"></div>
+<div class="service-desc">
+<h4>Beard Trim</h4>
+<hr>
+<p>Sharp, clean beard shaping and grooming.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="single-service">
+<img src="Assets/images/pic-3.jpg">
+<div class="overlay"></div>
+<div class="service-desc">
+<h4>Hair Cut</h4>
+<hr>
+<p>Professional haircuts suited to your personality.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="single-service">
+<img src="Assets/images/pic-4.jpg">
+<div class="overlay"></div>
+<div class="service-desc">
+<h4>Dry Shampoo</h4>
+<hr>
+<p>Premium hair wash and conditioning service.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section id="Testimonial">
+<div class="container">
+<div class="text-center mb-5">
+<p class="text-success fw-bold">TESTIMONIAL</p>
+<h1>What Client Says</h1>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="testimonial-card">
+<div class="d-flex align-items-center mb-3 user">
+<img src="Assets/images/img-1.jpg" class="me-3">
+<div>
+<h5>Ken Norman <i class="fa fa-twitter text-success"></i></h5>
+<small>@kennorman</small>
+</div>
+</div>
+<p>Excellent service and friendly staff. Highly recommended!</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="testimonial-card">
+<div class="d-flex align-items-center mb-3 user">
+<img src="Assets/images/img-2.jpg" class="me-3">
+<div>
+<h5>Liara Karian <i class="fa fa-twitter text-success"></i></h5>
+<small>@liarakarian</small>
+</div>
+</div>
+<p>Very professional atmosphere and amazing results.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="testimonial-card">
+<div class="d-flex align-items-center mb-3 user">
+<img src="Assets/images/img-3.jpg" class="me-3">
+<div>
+<h5>Ricky Daniel <i class="fa fa-twitter text-success"></i></h5>
+<small>@rickydaniel</small>
+</div>
+</div>
+<p>Best grooming experience I’ve ever had.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<section id="footer">
+<img src="Assets/images/footer-img.png" class="footer-img">
+<div class="container text-center">
+<h4>Opening Hours</h4>
+<p>Monday to Friday - 9AM to 9PM</p>
+<p>Saturday & Sunday - 9AM to 11PM</p>
+<hr>
+<h4>Get In Touch</h4>
+<p>30, ABC Colony, XYZ City</p>
+<p>Email: example@gmail.com</p>
+<p>Phone: 9899877654</p>
+
+<div class="social-links mt-4">
+<i class="fa fa-facebook"></i>
+<i class="fa fa-instagram"></i>
+<i class="fa fa-twitter"></i>
+<i class="fa fa-youtube-play"></i>
+</div>
+
+<p class="mt-3">© 2026 Barber Shop</p>
+</div>
+</section>
+
+</body>
+</html>
